@@ -221,3 +221,45 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Additional JupyterLab files
+.ipynb_checkpoints/
+.jupyter/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Environment variables
+.env.*
+!.env.example
+
+# Machine Learning model artifacts
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Dataset archives
+*.zip
+*.rar
+*.7z
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large datasets (enable only when needed)
+datasets/
+# data/
+# raw_data/
