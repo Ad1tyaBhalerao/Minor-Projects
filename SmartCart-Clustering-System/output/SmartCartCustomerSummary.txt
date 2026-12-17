@@ -1,0 +1,42 @@
+               Income    Recency  NumDealsPurchases  NumWebPurchases  \
+Cluster                                                                
+0        39680.580110  48.914917           2.594475         3.153591   
+1        72808.445693  49.202247           1.958801         5.687266   
+2        36960.143018  48.319820           2.594595         2.713964   
+3        70722.681303  50.504249           1.855524         5.790368   
+
+         NumCatalogPurchases  NumStorePurchases  NumWebVisitsMonth  Complain  \
+Cluster                                                                        
+0                   0.969061           4.143646           6.307182  0.011050   
+1                   5.498127           8.659176           3.580524  0.005618   
+2                   0.837838           3.623874           6.659910  0.011261   
+3                   5.014164           8.430595           3.728045  0.005666   
+
+         Response        Age  Customer_Tenure_Days  Total_Childrens  \
+Cluster                                                               
+0        0.076243  55.669613            342.939227         1.243094   
+1        0.166667  59.492509            369.720974         0.511236   
+2        0.141892  55.691441            338.781532         1.272523   
+3        0.320113  58.932011            376.280453         0.461756   
+
+         Total_Spendings  Education_Graduate  Education_Post-Graduate  \
+Cluster                                                                 
+0             221.955801            0.514917                 0.338122   
+1            1236.588015            0.471910                 0.455056   
+2             165.702703            0.488739                 0.378378   
+3            1190.385269            0.541076                 0.390935   
+
+         Education_Undergraduate  Living_With_Alone  Living_With_Partner  
+Cluster                                                                   
+0                       0.146961           0.000000             1.000000  
+1                       0.073034           0.000000             1.000000  
+2                       0.132883           0.993243             0.006757  
+3                       0.067989           1.000000             0.000000  
+
+Customer Suggestions:
+{
+    "Cluster 0": "Offer personalized discount coupons and promotional deals to encourage more frequent purchases.",
+    "Cluster 1": "Introduce loyalty programs, reward points, and personalized engagement campaigns to build trust and improve customer response.",
+    "Cluster 2": "Offer attractive discounts, limited-time deals, and special promotional offers to encourage purchase activity.",
+    "Cluster 3": "Provide premium services, exclusive offers, and personalized experiences to retain these high-value customers."
+}
